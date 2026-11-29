@@ -24,7 +24,7 @@ permalink: /music/
        style="border-radius:8px;object-fit:cover">
   <div>
     <div style="font-weight:600;font-size:16px;color:#111">Lost Oceanography</div>
-    <div style="color:#666;font-size:13px">Srzhypc · 2026 · EP</div>
+    <div style="color:#666;font-size:13px">Srzhypc</div>
     <div style="color:#999;font-size:12px;margin-top:4px">关于海面以下的那部分声音。</div>
   </div>
 </a>
