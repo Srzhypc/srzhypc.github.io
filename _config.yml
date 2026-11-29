@@ -7,5 +7,3 @@ kramdown:
   math_engine: mathjax
   input: GFM
 
-header_pages:
-  - about.md
