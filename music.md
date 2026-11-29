@@ -4,7 +4,7 @@ title: Music
 permalink: /music/
 ---
 
-<div style="max-width:700px;margin:24px auto 8px;">
+<div style="max-width:500px;margin:24px auto 8px;">
   <iframe style="border:0;display:block;width:100%;aspect-ratio:350/620;"
     src="https://bandcamp.com/EmbeddedPlayer/album=3304837301/size=large/bgcol=f5f5f5/linkcol=0687f5/track=1288479702/transparent=true/"
     seamless>
