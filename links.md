@@ -4,4 +4,4 @@ title: 友链
 permalink: /links/
 ---
 
-- [okutaabu's blog](okutaabu.top) — CTF / Reverse
+- [okutaabu's blog](https://okutaabu.top) — CTF / Reverse
