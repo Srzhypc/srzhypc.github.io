@@ -17,13 +17,16 @@ permalink: /music/
 
 ## 试听
 
-<div style="max-width:350px;margin:24px auto;">
-  <iframe style="border:0;width:100%;height:522px;"
-    src="https://bandcamp.com/EmbeddedPlayer/album=3304837301/size=large/bgcol=f5f5f5/linkcol=0687f5/track=1288479702/transparent=true/"
-    seamless>
-  </iframe>
-  <p style="text-align:center;font-size:14px;color:#888">
-    播放器无法显示？
-    <a href="https://neginerock.bandcamp.com/album/lost-oceanography" target="_blank">在 Bandcamp 打开 Lost Oceanography</a>
+<a href="https://neginerock.bandcamp.com/album/lost-oceanography" target="_blank"
+   style="display:flex;gap:14px;align-items:center;padding:14px;border:1px solid #e5e5e5;
+          border-radius:12px;text-decoration:none;max-width:420px;margin:24px auto">
+  <img src="https://f4.bcbits.com/img/a2192670964_10.jpg" width="84" height="84"
+       style="border-radius:8px;object-fit:cover">
+  <div>
+    <div style="font-weight:600;font-size:16px;color:#111">Lost Oceanography</div>
+    <div style="color:#666;font-size:13px">Srzhypc · 2026 · EP</div>
+    <div style="color:#999;font-size:12px;margin-top:4px">关于海面以下的那部分声音。</div>
+  </div>
+</a>
   </p>
 </div>
