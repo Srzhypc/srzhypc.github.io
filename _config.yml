@@ -6,3 +6,9 @@ markdown: kramdown
 kramdown:
   math_engine: mathjax
   input: GFM
+
+header_pages:
+  - index.md
+  - crypto.md
+  - music.md
+  - links.md
