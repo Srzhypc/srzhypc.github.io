@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Music_Production
+title: Music
 permalink: /music/
 ---
 
