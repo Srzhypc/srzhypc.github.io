@@ -1,0 +1,11 @@
+title: Srzhypc's Blog
+description: Crypto & Meme & Music Production
+theme: minima
+markdown: kramdown
+
+kramdown:
+  math_engine: mathjax
+  input: GFM
+
+header_pages:
+  - about.md
