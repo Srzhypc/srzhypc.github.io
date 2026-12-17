@@ -158,7 +158,7 @@ r_1 + \omega^2 r_2 + \omega r_3 = v
 \end{cases}
 $$
 
-解得
+解得：
 
 $$
 \begin{cases}
@@ -168,7 +168,7 @@ r_3 = \dfrac{-a + \omega u + \omega^2 v}{3}
 \end{cases}
 $$
 
-代回 $u,v$ 得
+代回 $u,v$ 得：
 
 $$
 r_k
@@ -183,16 +183,7 @@ $$
 
 $$a=\frac{B}{A},\quad b=\frac{C}{A},\quad c=\frac{D}{A}$$
 
-代回上式即得
-
-$$
-x_k=\frac13\left(
--a+\omega^{2k}\sqrt[3]{\frac{-2a^3+9ab-27c+3\sqrt{-3\Delta}}{2}}
-+\omega^{k}\sqrt[3]{\frac{-2a^3+9ab-27c-3\sqrt{-3\Delta}}{2}}
-\right)
-$$
-
-$$\Delta=18abc-4a^3c+a^2b^2-4b^3-27c^2$$
+代回上式即得。
 
 ---
 
@@ -227,145 +218,137 @@ r_1 r_2 r_3 r_4 = d
 \end{cases}
 $$
 
-本原四次单位根 $\zeta = i$ ，满足 $i^4 = 1,\ i^2 = -1,\ i^3 = -i$ 。
-
-拉格朗日预解式：
+定义三个 $V_4$ 预解式：
 
 $$
 \begin{cases}
-\phi_1 = r_1 + i r_2 - r_3 - i r_4\\
-\phi_2 = r_1 - i r_2 - r_3 + i r_4\\
-\phi_3 = r_1 - r_2 + r_3 - r_4
+u = r_1+r_2-r_3-r_4,\\
+v = r_1-r_2-r_3+r_4,\\
+w = r_1-r_2+r_3-r_4.
 \end{cases}
 $$
 
-克莱因四元群：
-
-$$V_4=\{e,\ (12)(34),\ (13)(24),\ (14)(23)\}$$
-
-取 $V_4$ 的生成元 $\sigma=(12)(34)$ ：
+对 $V_4$ 的三个非单位元：
 
 $$
 \begin{aligned}
-\sigma(\phi_1)&=r_2+i r_1-r_4-i r_3=i\phi_2\\
-\sigma(\phi_2)&=r_2-i r_1-r_4+i r_3=-i\phi_1\\
-\sigma(\phi_3)&=r_2-r_1+r_4-r_3=-\phi_3
+\sigma_1=(12)(34)&:\quad u\mapsto u,\quad v\mapsto -v,\quad w\mapsto -w,\\
+\sigma_2=(13)(24)&:\quad u\mapsto -u,\quad v\mapsto -v,\quad w\mapsto w,\\
+\sigma_3=(14)(23)&:\quad u\mapsto -u,\quad v\mapsto v,\quad w\mapsto -w.
 \end{aligned}
 $$
 
-$$\sigma(\phi_1^4)=\phi_2^4,\qquad\sigma(\phi_2^4)=\phi_1^4,\qquad\sigma(\phi_3^4)=\phi_3^4$$
+所以对任意 $\sigma\in V_4$ ：
 
-对 $(13)(24)$ ：
+$$
+\sigma(u^2)=u^2,\qquad \sigma(v^2)=v^2,\qquad \sigma(w^2)=w^2,
+$$
 
-$$\phi_1\mapsto-\phi_1,\quad\phi_2\mapsto-\phi_2,\quad\phi_3\mapsto\phi_3\quad\Longrightarrow\quad\phi_i^4\mapsto\phi_i^4$$
+即 $u^2,v^2,w^2$ 是 $V_4$ 的不变量。
 
-对 $(14)(23)$ ：
+取 $A_4/V_4$ 的生成元 3-轮换 $\tau=(123)$ ，则：
 
-$$\phi_1\mapsto-i\phi_2,\quad\phi_2\mapsto i\phi_1,\quad\phi_3\mapsto-\phi_3\quad\Longrightarrow\quad\phi_1^4\leftrightarrow\phi_2^4,\ \phi_3^4\mapsto\phi_3^4$$
+$$
+\tau(u)=-v,\qquad \tau(v)=-w,\qquad \tau(w)=u,
+$$
 
-因此 $V_4$ 把三个四次幂置换（ $\phi_1^4\leftrightarrow\phi_2^4$ ， $\phi_3^4$ 不动）， $V_4$ 的不变量是
+故：
 
-$$\phi_1^4+\phi_2^4,\qquad \phi_1^4\phi_2^4,\qquad \phi_3^4$$
+$$
+\tau(u^2)=v^2,\qquad \tau(v^2)=w^2,\qquad \tau(w^2)=u^2,
+$$
 
-取 $A_4/V_4$ 的生成元 3-轮换 $\tau$ ，它轮换 $\phi_1^4,\phi_2^4,\phi_3^4$ 。
+即 $\tau$ 轮换 $u^2,v^2,w^2$ 。
 
-于是 $\phi_1^4,\phi_2^4,\phi_3^4$ 是三次预解方程的根：
+于是 $u^2,v^2,w^2$ 是三次预解方程的根：
 
 $$y^3 - S_1 y^2 + S_2 y - S_3 = 0$$
 
-其中
+其中：
 
 $$
 \begin{cases}
-S_1 = \phi_1^4 + \phi_2^4 + \phi_3^4\\
-S_2 = \phi_1^4 \phi_2^4 + \phi_1^4 \phi_3^4 + \phi_2^4 \phi_3^4\\
-S_3 = \phi_1^4 \phi_2^4 \phi_3^4
+S_1 = u^2+v^2+w^2 = 3a^2-8b,\\[4pt]
+S_2 = u^2v^2+u^2w^2+v^2w^2 = 3a^4-16a^2b+16b^2+16ac-64d,\\[4pt]
+S_3 = u^2v^2w^2 = (a^3-4ab+8c)^2.
 \end{cases}
 $$
 
-套用三次求根公式得三根 $y_0,y_1,y_2$ ：
+记：
 
 $$
-y_k=\frac13\left(
-S_1
-+\omega^{2k}\sqrt[3]{\frac{2S_1^3-9S_1S_2+27S_3+3\sqrt{-3\Delta_y}}{2}}
-+\omega^{k}\sqrt[3]{\frac{2S_1^3-9S_1S_2+27S_3-3\sqrt{-3\Delta_y}}{2}}
-\right),\quad k=0,1,2
+\Delta_y = 18S_1S_2S_3 - 4S_1^3S_3 + S_1^2S_2^2 - 4S_2^3 - 27S_3^2
 $$
 
-其中
+$$
+Y_\pm = \frac{2S_1^3 - 9S_1S_2 + 27S_3 \pm 3\sqrt{-3\Delta_y}}{2}
+$$
 
-$$\Delta_y=18S_1S_2S_3-4S_1^3S_3+S_1^2S_2^2-4S_2^3-27S_3^2$$
+则三次预解方程的三根为：
 
-取四次根
+$$
+y_k=\frac13\left(S_1+\omega^{2k}\sqrt[3]{Y_+}+\omega^{k}\sqrt[3]{Y_-}\right),\quad k=0,1,2
+$$
 
-$$\phi_1=\sqrt[4]{y_0},\qquad \phi_2=\sqrt[4]{y_1},\qquad \phi_3=\sqrt[4]{y_2}$$
+取平方根：
 
-（分支需与 $\phi_i$ 的定义匹配），再由线性方程组
+$$
+u=\sqrt{y_0},\qquad v=\sqrt{y_1},\qquad w=\sqrt{y_2}
+$$
+
+其中平方根的分支需匹配：
+
+$$uvw = -(a^3-4ab+8c)$$
+
+由线性方程组：
 
 $$
 \begin{cases}
-r_1+r_2+r_3+r_4=-a\\
-r_1+i r_2-r_3-i r_4=\phi_1\\
-r_1-i r_2-r_3+i r_4=\phi_2\\
-r_1-r_2+r_3-r_4=\phi_3
+r_1+r_2+r_3+r_4=-a,\\
+r_1+r_2-r_3-r_4=u,\\
+r_1-r_2-r_3+r_4=v,\\
+r_1-r_2+r_3-r_4=w
 \end{cases}
 $$
 
-解得
+解得：
 
 $$
 \begin{aligned}
-r_1 &= \frac14\big(-a + \phi_1 + \phi_2 + \phi_3\big)\\
-r_2 &= \frac14\big(-a -i\phi_1 + i\phi_2 - \phi_3\big)\\
-r_3 &= \frac14\big(-a - \phi_1 - \phi_2 + \phi_3\big)\\
-r_4 &= \frac14\big(-a +i\phi_1 - i\phi_2 - \phi_3\big)
+r_1&=\frac{-a+u+v+w}{4},\\
+r_2&=\frac{-a+u-v-w}{4},\\
+r_3&=\frac{-a-u-v+w}{4},\\
+r_4&=\frac{-a-u+v-w}{4}.
 \end{aligned}
 $$
 
-记
+即四根可统一写成：
 
-$$Y_\pm=\frac{2S_1^3-9S_1S_2+27S_3\pm3\sqrt{-3\Delta_y}}{2},\qquad
-\Delta_y=18S_1S_2S_3-4S_1^3S_3+S_1^2S_2^2-4S_2^3-27S_3^2$$
-
-则三次预解方程 $y^3-S_1y^2+S_2y-S_3=0$ 的三根为
-
-$$y_k=\frac13\left(S_1+\omega^{2k}\sqrt[3]{Y_+}+\omega^{k}\sqrt[3]{Y_-}\right),\quad k=0,1,2$$
-
-四根为
-
-$$r_k=\frac14\left(-a+i^{\,1-k}\sqrt[4]{y_0}+i^{\,k-1}\sqrt[4]{y_1}+(-1)^{k-1}\sqrt[4]{y_2}\right),\quad k=1,2,3,4$$
+$$
+r=\frac14\left(-a+\varepsilon_1 u+\varepsilon_2 v+\varepsilon_3 w\right),\qquad
+\varepsilon_i\in\{\pm1\},\quad \varepsilon_1\varepsilon_2\varepsilon_3=1.
+$$
 
 全展开：
 
 $$
 \begin{aligned}
-r_k=\frac14\bigg(
+r=\frac14\Bigg(
 &-a
-+i^{\,1-k}\sqrt[4]{\frac{S_1+\sqrt[3]{Y_+}+\sqrt[3]{Y_-}}{3}}\\
-&+i^{\,k-1}\sqrt[4]{\frac{S_1+\omega^{2}\sqrt[3]{Y_+}+\omega\sqrt[3]{Y_-}}{3}}\\
-&+(-1)^{k-1}\sqrt[4]{\frac{S_1+\omega\sqrt[3]{Y_+}+\omega^{2}\sqrt[3]{Y_-}}{3}}
-\bigg),\qquad k=1,2,3,4
++\varepsilon_1\sqrt{\frac{S_1+\sqrt[3]{Y_+}+\sqrt[3]{Y_-}}{3}}\\
+&+\varepsilon_2\sqrt{\frac{S_1+\omega^{2}\sqrt[3]{Y_+}+\omega\sqrt[3]{Y_-}}{3}}\\
+&+\varepsilon_3\sqrt{\frac{S_1+\omega\sqrt[3]{Y_+}+\omega^{2}\sqrt[3]{Y_-}}{3}}
+\Bigg)
 \end{aligned}
 $$
 
-首项不为 $1$ ： $Ax^4+Bx^3+Cx^2+Dx+E=0$ ，令
+其中 $\varepsilon_i\in\{\pm1\}$ 、 $\varepsilon_1\varepsilon_2\varepsilon_3=1$ ，且平方根分支满足 $uvw=-(a^3-4ab+8c)$ 。
+
+首项不为 $1$ ： $Ax^4+Bx^3+Cx^2+Dx+E=0$ ，令：
 
 $$a=\frac{B}{A},\quad b=\frac{C}{A},\quad c=\frac{D}{A},\quad d=\frac{E}{A}$$
 
-代回即得（形式不变）：
-
-$$
-\begin{aligned}
-x_k=\frac14\bigg(
-&-a
-+i^{\,1-k}\sqrt[4]{\frac{S_1+\sqrt[3]{Y_+}+\sqrt[3]{Y_-}}{3}}\\
-&+i^{\,k-1}\sqrt[4]{\frac{S_1+\omega^{2}\sqrt[3]{Y_+}+\omega\sqrt[3]{Y_-}}{3}}\\
-&+(-1)^{k-1}\sqrt[4]{\frac{S_1+\omega\sqrt[3]{Y_+}+\omega^{2}\sqrt[3]{Y_-}}{3}}
-\bigg),\qquad k=1,2,3,4
-\end{aligned}
-$$
-
+代回上式即得。
 
 <script>
 window.MathJax = {
